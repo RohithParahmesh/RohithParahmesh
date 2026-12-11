@@ -49,7 +49,7 @@ I'm an AI researcher and Product dev based out of India.
 - 🌐 [github.com/RohithParahmesh](https://github.com/RohithParahmesh)
 - 📫 [rohithparahmesh@gmail.com](mailto:rohithparahmesh@gmail.com)  
 - 💼 [LinkedIn](https://www.linkedin.com/in/rohparahmesh)  
-- 🧠 Always open to research collabs, internships, and startup discussions!
+- 🧠 Always open to research collabs and startup discussions!
 
 ---
 
