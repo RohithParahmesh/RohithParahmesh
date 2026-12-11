@@ -12,11 +12,9 @@
 
 # 👋 Hi, I'm Rohith Parahmesh
 
-I'm a Machine Learning Engineer and full-stack developer from India 🇮🇳 with a deep interest in research, product building, and tackling real-world problems with AI.
-
+I'm an AI researcher and Product dev based out of India.
 - 🎓 B.Tech in Computer Science at VIT Vellore  
-- 💼 Currently working as an ML/Backend Developer  
-- 🔬 Interested in AI research — especially **physics-inspired AI**, **multimodal systems**, and **reasoning under uncertainty**
+- 💼 Currently working as a Researcher with NPCI and IISc working in Graph computation optimization, ML research and LLM based workflows.
 
 ---
 
@@ -55,5 +53,5 @@ I'm a Machine Learning Engineer and full-stack developer from India 🇮🇳 wit
 
 ---
 
-> “Build boldly. Learn relentlessly. Stay curious.” 🚀
+> “skibidi dop dop dop yes yes yes yes” 🚀
 
